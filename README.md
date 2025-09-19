@@ -2,7 +2,7 @@
 
 🎯 Desenvolvedor focado em DevOps e Desenvolvimento Full Stack  
 🌐 Stack principal: **JavaScript, HTML, CSS, React, TypeScript, Java**  
-🚀 Apaixonado por automação, performance e boas práticas de deploy
+🚀 🚀 Explorando como melhorar meus projetos.
 
 ---
 
@@ -21,10 +21,10 @@
 ### 📫 Como me encontrar
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/seu-usuario)  
-- 📧 Email: seuemail@exemplo.com  
-- 🌐 Portfólio: [seusite.com](https://seusite.com)
 
 ---
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Skiperd&layout=compact&langs_count=6&theme=radical)
+
 
 ### ⚡ Fun fact
 
