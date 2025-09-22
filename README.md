@@ -20,7 +20,7 @@
 
 ### 📫 Como me encontrar
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/seu-usuario)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/)  
 
 ---
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Skiperd&layout=compact&langs_count=6&theme=radical)
